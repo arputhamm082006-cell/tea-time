@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Shop — Track your orders</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FBF4E8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23241610'/%3E%3Cpath d='M9 12h14l-1.4 10.2A3 3 0 0 1 18.6 25h-5.2a3 3 0 0 1-3-2.8L9 12Z' fill='%23FBF4E8'/%3E%3Cpath d='M10 9.5h12' stroke='%23B4552D' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Calistoga&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/track.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#track-main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Coffee Shop, back to the shop">
+      <span>Coffee Shop</span>
+    </a>
+    <a class="staff-back" href="/">Back to the shop</a>
+  </header>
+
+  <main class="track" id="track-main">
+    <div class="track__intro">
+      <p class="eyebrow">Your orders</p>
+      <h1>Where's my coffee?</h1>
+      <p>Every order you place while signed in shows up here with its current status. This page refreshes itself every 20 seconds.</p>
+    </div>
+
+    <section class="staff__gate" id="track-signed-out" hidden aria-labelledby="track-signin-title">
+      <h2 id="track-signin-title">Sign in to track an order</h2>
+      <p>Orders placed as a guest aren't linked to an account. Sign in before you order and it will appear here.</p>
+      <a class="button button--primary" href="/">Go to the shop and sign in</a>
+    </section>
+
+    <section id="track-signed-in" hidden aria-labelledby="track-list-title">
+      <h2 id="track-list-title" class="sr-only">Your orders</h2>
+      <div class="staff__toolbar">
+        <p class="staff__summary" id="track-summary" role="status">Loading your orders…</p>
+        <div class="staff__actions">
+          <button class="button button--ghost" id="track-refresh" type="button">Refresh</button>
+        </div>
+      </div>
+      <p class="form-error" id="track-error" role="alert" hidden></p>
+      <div class="track__list" id="track-list"></div>
+    </section>
+
+    <p class="form-error" id="track-load-error" role="alert" hidden></p>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Coffee Shop</span>
+    <span class="footer__note">14 Church Street, Bengaluru</span>
+    <a class="footer__top" href="/">Back to the shop</a>
+  </footer>
+</body>
+</html>

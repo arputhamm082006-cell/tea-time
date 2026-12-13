@@ -1,0 +1,261 @@
+{
+  "currency": "INR",
+  "taxRate": 0.05,
+  "taxLabel": "GST (5%)",
+  "delivery": {
+    "fee": 4900,
+    "label": "Delivery",
+    "note": "Within 5 km · 30–40 min"
+  },
+  "options": {
+    "size": {
+      "label": "Size",
+      "choices": [
+        { "id": "regular", "label": "Regular", "price": 0 },
+        { "id": "large", "label": "Large", "price": 4000 }
+      ]
+    },
+    "milk": {
+      "label": "Milk",
+      "choices": [
+        { "id": "whole", "label": "Whole milk", "price": 0 },
+        { "id": "oat", "label": "Oat milk", "price": 3000 },
+        { "id": "almond", "label": "Almond milk", "price": 3000 },
+        { "id": "none", "label": "No milk", "price": 0 }
+      ]
+    },
+    "shots": { "label": "Extra shots", "price": 4000, "max": 2 }
+  },
+  "options": {
+    "size": {
+      "label": "Size",
+      "choices": [
+        { "id": "regular", "label": "Regular", "price": 0 },
+        { "id": "large", "label": "Large", "price": 4000 }
+      ]
+    },
+    "milk": {
+      "label": "Milk",
+      "choices": [
+        { "id": "whole", "label": "Whole milk", "price": 0 },
+        { "id": "oat", "label": "Oat milk", "price": 3000 },
+        { "id": "almond", "label": "Almond milk", "price": 3000 },
+        { "id": "none", "label": "No milk", "price": 0 }
+      ]
+    },
+    "shots": { "label": "Extra shots", "price": 4000, "max": 2 }
+  },
+  "timeSlots": [
+    { "id": "asap", "label": "As soon as possible" },
+    { "id": "30", "label": "In 30 minutes" },
+    { "id": "60", "label": "In 1 hour" }
+  ],
+  "categories": [
+    { "id": "espresso", "name": "Espresso" },
+    { "id": "cold", "name": "Cold" },
+    { "id": "tea", "name": "Tea" },
+    { "id": "pastry", "name": "Pastry" },
+    { "id": "cake", "name": "Cakes" },
+    { "id": "food", "name": "Food" }
+  ],
+  "items": [
+    {
+      "id": "espresso",
+      "category": "espresso",
+      "name": "Espresso",
+      "description": "Double shot of the house blend. Cocoa, blood orange, a little sweetness.",
+      "price": 12000,
+      "options": ["size", "milk", "shots"],
+      "defaultMilk": "none",
+      "tags": []
+    },
+    {
+      "id": "cortado",
+      "category": "espresso",
+      "name": "Cortado",
+      "description": "Equal parts espresso and steamed milk. Small, strong, friendly.",
+      "price": 16000,
+      "options": ["size", "milk", "shots"],
+      "defaultMilk": "whole",
+      "tags": []
+    },
+    {
+      "id": "flat-white",
+      "category": "espresso",
+      "name": "Flat White",
+      "description": "Two ristretto shots under a thin layer of silky microfoam.",
+      "price": 19000,
+      "options": ["size", "milk", "shots"],
+      "defaultMilk": "whole",
+      "tags": ["Popular"]
+    },
+    {
+      "id": "mocha",
+      "category": "espresso",
+      "name": "Mocha",
+      "description": "Seventy-percent dark chocolate, espresso, and steamed milk.",
+      "price": 22000,
+      "options": ["size", "milk", "shots"],
+      "defaultMilk": "whole",
+      "tags": []
+    },
+    {
+      "id": "cold-brew",
+      "category": "cold",
+      "name": "Cold Brew",
+      "description": "Steeped for eighteen hours and poured over ice. Smooth, dark, and low in acidity.",
+      "price": 22000,
+      "options": ["size", "milk", "shots"],
+      "defaultMilk": "none",
+      "tags": ["Vegan"]
+    },
+    {
+      "id": "iced-latte",
+      "category": "cold",
+      "name": "Iced Latte",
+      "description": "Double espresso, cold milk, and ice. Simple and cold enough to wake you up.",
+      "price": 23000,
+      "options": ["size", "milk", "shots"],
+      "defaultMilk": "whole",
+      "tags": []
+    },
+    {
+      "id": "cold-coffee",
+      "category": "cold",
+      "name": "Cold Coffee",
+      "description": "Blended coffee, milk, and a spoon of jaggery. Thick, cold, and nostalgic.",
+      "price": 24000,
+      "options": ["size", "milk", "shots"],
+      "defaultMilk": "whole",
+      "tags": ["Popular"]
+    },
+    {
+      "id": "masala-chai",
+      "category": "tea",
+      "name": "Masala Chai",
+      "description": "House-spiced black tea with oat milk, ginger, and cardamom.",
+      "price": 15000,
+      "options": ["size", "milk"],
+      "defaultMilk": "oat",
+      "tags": ["Popular", "Vegan"]
+    },
+    {
+      "id": "matcha-latte",
+      "category": "tea",
+      "name": "Matcha Latte",
+      "description": "Ceremonial-grade matcha, whisked to order and poured over milk.",
+      "price": 24000,
+      "options": ["size", "milk"],
+      "defaultMilk": "whole",
+      "tags": []
+    },
+    {
+      "id": "earl-grey",
+      "category": "tea",
+      "name": "Earl Grey",
+      "description": "Bergamot black tea, served in a pot. Milk on the side.",
+      "price": 13000,
+      "options": ["size", "milk"],
+      "defaultMilk": "none",
+      "tags": []
+    },
+    {
+      "id": "hojicha",
+      "category": "tea",
+      "name": "Hojicha",
+      "description": "Roasted green tea. Toasty, mellow, and low in caffeine.",
+      "price": 18000,
+      "options": ["size", "milk"],
+      "defaultMilk": "none",
+      "tags": []
+    },
+    {
+      "id": "butter-croissant",
+      "category": "pastry",
+      "name": "Butter Croissant",
+      "description": "Laminated over three days and baked at dawn. Shatters on cue.",
+      "price": 14000,
+      "tags": ["Popular"]
+    },
+    {
+      "id": "cardamom-bun",
+      "category": "pastry",
+      "name": "Cardamom Bun",
+      "description": "Sticky, fragrant, and best while it is still warm.",
+      "price": 12000,
+      "tags": []
+    },
+    {
+      "id": "banana-bread",
+      "category": "pastry",
+      "name": "Banana Bread",
+      "description": "Brown butter, toasted walnut, and a pinch of sea salt.",
+      "price": 13000,
+      "tags": []
+    },
+    {
+      "id": "sea-salt-cookie",
+      "category": "pastry",
+      "name": "Sea Salt Cookie",
+      "description": "Dark chocolate chunks, flaky salt, and a chewy middle.",
+      "price": 9000,
+      "tags": ["Vegan"]
+    },
+    {
+      "id": "basque-cheesecake",
+      "category": "cake",
+      "name": "Basque Cheesecake",
+      "description": "Burnt on top, custardy in the middle, with a pinch of sea salt.",
+      "price": 26000,
+      "tags": ["Popular"]
+    },
+    {
+      "id": "dark-chocolate-cake",
+      "category": "cake",
+      "name": "Dark Chocolate Cake",
+      "description": "Two layers of 70% chocolate, soft ganache, and flake salt.",
+      "price": 24000,
+      "tags": []
+    },
+    {
+      "id": "lemon-olive-oil-cake",
+      "category": "cake",
+      "name": "Lemon Olive Oil Cake",
+      "description": "Tender, citrusy, and finished with a thin lemon glaze.",
+      "price": 22000,
+      "tags": []
+    },
+    {
+      "id": "carrot-walnut-cake",
+      "category": "cake",
+      "name": "Carrot Walnut Cake",
+      "description": "Spiced carrot cake, cream cheese frosting, and toasted walnuts.",
+      "price": 23000,
+      "tags": []
+    },
+    {
+      "id": "avocado-toast",
+      "category": "food",
+      "name": "Avocado Toast",
+      "description": "Sourdough, smashed avocado, chilli oil, and lime. A proper breakfast.",
+      "price": 28000,
+      "tags": ["Vegan"]
+    },
+    {
+      "id": "paneer-tikka-sandwich",
+      "category": "food",
+      "name": "Paneer Tikka Sandwich",
+      "description": "Grilled sourdough, spiced paneer, and mint chutney.",
+      "price": 26000,
+      "tags": []
+    },
+    {
+      "id": "cheese-toastie",
+      "category": "food",
+      "name": "Cheese Toastie",
+      "description": "Three cheeses, mustard, and buttery sourdough pressed until crisp.",
+      "price": 22000,
+      "tags": []
+    }
+  ]
+}
